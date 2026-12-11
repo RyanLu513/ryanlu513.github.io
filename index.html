@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="zh-CN">
 <head>
@@ -5,14 +6,91 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Hengjun Lu | Home</title>
   <link rel="stylesheet" href="assets/style.css" />
+
+  <style>
+    .news-item {
+      margin-bottom: 25px;
+    }
+
+    .news-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 15px;
+    }
+
+    .news-title {
+      font-weight: 600;
+    }
+
+    .news-date {
+      font-style: italic;
+      white-space: nowrap;
+    }
+
+    .news-images {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .news-images img {
+      height: 160px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+      transition: transform 0.2s ease;
+      cursor: pointer;
+    }
+
+    .news-images img:hover {
+      transform: translateY(-3px);
+    }
+
+    .intro-card {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .profile-image {
+      width: 260px;
+      max-width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    @media (max-width: 600px) {
+      .intro-card {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .news-images img {
+        height: auto;
+        max-height: 220px;
+        max-width: 100%;
+      }
+
+      .news-images a {
+        max-width: 100%;
+      }
+    }
+  </style>
+
 </head>
+
 <body>
   <div class="container">
+
     <div class="header">
       <div class="brand">
         <h1>Hengjun (Ryan) Lu</h1>
-       
       </div>
+
       <div class="nav">
         <a class="active" href="index.html">Home</a>
         <a href="education.html">Education</a>
@@ -23,157 +101,266 @@
       </div>
     </div>
 
-   <div class="card" style="display:flex; align-items:center; gap:40px;">
 
-  <!-- 左边图片 -->
-  <div>
-    <img src="assets/images/profile.jpg"
-         style="width:260px;
-                border-radius:20px;
-                box-shadow:0 8px 25px rgba(0,0,0,0.15);">
-  </div>
+    <!-- Introduction -->
 
-  <!-- 右边文字 -->
-  <div>
-    <h2>Introduction</h2>
-    <p>
-      Hi, my name is Hengjun Ryan Lu. I am currently a AI Chip Physical Design Engineer at ByteDance. 
-      I received my master degree from University of Southern California and bachelor degree from University of Birmingham. 
-    </p>
-<p>
-      My research interest: Advanced 3D IC technology; AI for EDA
-      
-    </p>
-    <p>
-      <a href="mailto:ryanlu513666@gmail.com">Email</a>: ryanlu513666@gmail.com · 
-      
-      <a href="https://www.linkedin.com/in/ryan-hengjun-lu" target="_blank">LinkedIn</a>: ryan-hengjun-lu · 
-      <a href="https://github.com/ryanlu513" target="_blank">GitHub</a>: ryanlu513 
-    </p>
-  </div>
+    <div class="card intro-card">
 
-</div>
+      <div>
+        <img src="assets/images/profile.jpg"
+             class="profile-image"
+             alt="Hengjun Lu">
+      </div>
+
+      <div>
+        <h2>Introduction</h2>
+
+        <p>
+          Hi, my name is Hengjun Ryan Lu. I am currently a AI Chip 
+          Physical Design Engineer at ByteDance.
+          I received my master degree from University of Southern 
+          California and bachelor degree from University of Birmingham.
+        </p>
+
+        <p>
+          My research interest: Advanced 3D IC technology; AI for EDA
+        </p>
+
+        <p>
+          <a href="mailto:ryanlu513666@gmail.com">Email</a>:
+          ryanlu513666@gmail.com ·
+
+          <a href="https://www.linkedin.com/in/ryan-hengjun-lu"
+             target="_blank">LinkedIn</a>: ryan-hengjun-lu ·
+
+          <a href="https://github.com/ryanlu513"
+             target="_blank">GitHub</a>: ryanlu513
+        </p>
+      </div>
+
+    </div>
+
+
+    <!-- Recently -->
 
     <div class="card">
-  <h2>Recently</h2>
+      <h2>Recently</h2>
 
 
-<div style="margin-bottom:20px;">
-    <div style="display:flex; justify-content:space-between; align-items:baseline;">
-      <span style="font-weight:600;">
-        Passed the Probation
-      </span>
-      <span class="small" style="font-style:italic;">
-        October 2026
-      </span>
+      <!-- News 1 -->
+
+      <div class="news-item">
+
+        <div class="news-header">
+          <span class="news-title">
+            Passed the Probation
+          </span>
+
+          <span class="small news-date">
+            October 2026
+          </span>
+        </div>
+
+        <p class="small" style="margin-top:6px;">
+          I have successfully completed my probation period and 
+          officially become a PD Engineer. My primary responsibility 
+          is the physical design of AI chips, and I will also dedicate 
+          part of my time to researching and exploring advanced 
+          technologies. My first task is the physical design of a 
+          matrix module.
+        </p>
+
+        <!-- News 1 Images -->
+        <div class="news-images">
+
+          <a href="assets/images/probation1.jpg" target="_blank">
+            <img src="assets/images/probation1.jpg" alt="Probation">
+          </a>
+
+          <a href="assets/images/probation2.jpg" target="_blank">
+            <img src="assets/images/probation2.jpg" alt="Work">
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- News 2 -->
+
+      <div class="news-item">
+
+        <div class="news-header">
+          <span class="news-title">
+            Join ByteDance!
+          </span>
+
+          <span class="small news-date">
+            May 2026
+          </span>
+        </div>
+
+        <p class="small" style="margin-top:6px;">
+          I just Joined ByteDance Silicon Platform as a Asic Physical 
+          Design Engineer. I will be in charge of AI Chip Back-End 
+          Design(from netlist to GDSII) using TSMC advanced process 
+          technologies. I'm starting with a training project named ARM-A55.
+        </p>
+
+        <!-- News 2 Images -->
+        <div class="news-images">
+
+          <a href="assets/images/bytedance1.jpg" target="_blank">
+            <img src="assets/images/bytedance1.jpg" alt="ByteDance">
+          </a>
+
+          <a href="assets/images/bytedance2.jpg" target="_blank">
+            <img src="assets/images/bytedance2.jpg" alt="Office">
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- News 3 -->
+
+      <div class="news-item">
+
+        <div class="news-header">
+          <span class="news-title">
+            Graduate from USC
+          </span>
+
+          <span class="small news-date">
+            May 2026
+          </span>
+        </div>
+
+        <p class="small" style="margin-top:6px;">
+          I received Grade A in EE680 and finally graduated from USC,
+          received master degree of science in ELectrical Engineering.
+          Thank for all the Professors and schoolmates who helped me 
+          during my life in USC!
+        </p>
+
+        <!-- News 3 Images -->
+        <div class="news-images">
+
+          <a href="assets/images/graduation1.jpg" target="_blank">
+            <img src="assets/images/graduation1.jpg" alt="Graduation">
+          </a>
+
+          <a href="assets/images/graduation2.jpg" target="_blank">
+            <img src="assets/images/graduation2.jpg" alt="USC">
+          </a>
+
+          <a href="assets/images/graduation3.jpg" target="_blank">
+            <img src="assets/images/graduation3.jpg" alt="Commencement">
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- News 4 -->
+
+      <div class="news-item">
+
+        <div class="news-header">
+          <span class="news-title">
+            This personal website has been made by myself!
+          </span>
+
+          <span class="small news-date">
+            Feb 2026
+          </span>
+        </div>
+
+        <p class="small" style="margin-top:6px;">
+          Fight On!
+        </p>
+
+        <!-- News 4 Images -->
+        <div class="news-images">
+
+          <a href="assets/images/website.jpg" target="_blank">
+            <img src="assets/images/website.jpg" alt="Personal Website">
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- News 5 -->
+
+      <div class="news-item">
+
+        <div class="news-header">
+          <span class="news-title">
+            New Semester Begins!
+          </span>
+
+          <span class="small news-date">
+            Jan 2026
+          </span>
+        </div>
+
+        <p class="small" style="margin-top:6px;">
+          My last semester at USC has just started. I will be taking 
+          EE510 - Linear Algebra and EE680 - Computer-Aided Design of 
+          Digital Systems. I hope to gain valuable experience and 
+          achieve strong academic results. :)
+        </p>
+
+        <!-- News 5 Images -->
+        <div class="news-images">
+
+          <a href="assets/images/semester.jpg" target="_blank">
+            <img src="assets/images/semester.jpg" alt="New Semester">
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- News 6 -->
+
+      <div class="news-item">
+
+        <div class="news-header">
+          <span class="news-title">
+            Offer from ByteDance!
+          </span>
+
+          <span class="small news-date">
+            Dec 2025
+          </span>
+        </div>
+
+        <p class="small" style="margin-top:6px;">
+          I received a job offer from ByteDance, the position is 
+          AI chip Physical Design Engeneei!
+        </p>
+
+        <!-- News 6 Images -->
+        <div class="news-images">
+
+          <a href="assets/images/offer.jpg" target="_blank">
+            <img src="assets/images/offer.jpg" alt="ByteDance Offer">
+          </a>
+
+        </div>
+
+      </div>
+
     </div>
-
-    <p class="small" style="margin-top:6px;">
-      I have successfully completed my probation period and officially become a PD Engineer. My primary responsibility is the physical design of AI chips, and I will also dedicate part of my time to researching and exploring advanced technologies. My first task
-      
-      is the physical design of a matrix module.
-    </p>
-  </div>
-
-
-
-
-
-
-
-
-      
- <div style="margin-bottom:20px;">
-    <div style="display:flex; justify-content:space-between; align-items:baseline;">
-      <span style="font-weight:600;">
-        Join ByteDance!
-      </span>
-      <span class="small" style="font-style:italic;">
-        May 2026
-      </span>
-    </div>
-
-    <p class="small" style="margin-top:6px;">
-      I just Joined ByteDance Silicon Platform as a Asic Physical Design Engineer. I will be in charge of AI Chip Back-End Design(from netlist to GDSII) using TSMC advanced process technologies.
-      I'm starting with a training project named ARM-A55. 
-    </p>
-  </div>
-
-      
-  <!-- 第一条 -->
-             <div style="margin-bottom:20px;">
-    <div style="display:flex; justify-content:space-between; align-items:baseline;">
-      <span style="font-weight:600;">
-        Graduate from USC
-      </span>
-      <span class="small" style="font-style:italic;">
-        May 2026
-      </span>
-    </div>
-
-    <p class="small" style="margin-top:6px;">
-      I received Grade A in EE680 and finally graduated from USC, received master degree of science in ELectrical Engineering.
-      Thank for all the Professors and schoolmates who helped me during my life in USC!
-    </p>
-  </div>
-
-
-
-      
-  <div style="margin-bottom:20px;">
-    <div style="display:flex; justify-content:space-between; align-items:baseline;">
-      <span style="font-weight:600;">
-        This personal website has been made by myself!
-      </span>
-      <span class="small" style="font-style:italic;">
-        Feb 2026
-      </span>
-    </div>
-
-    <p class="small" style="margin-top:6px;">
-      Fight On!
-    </p>
-  </div>
-
-  <!-- 第二条 -->
-  <div style="margin-bottom:20px;">
-    <div style="display:flex; justify-content:space-between; align-items:baseline;">
-      <span style="font-weight:600;">
-        New Semester Begins!
-      </span>
-      <span class="small" style="font-style:italic;">
-        Jan 2026
-      </span>
-    </div>
-
-    <p class="small" style="margin-top:6px;">
-      My last semester at USC has just started. I will be taking EE510 - Linear Algebra 
-      and EE680 - Computer-Aided Design of Digital Systems. I hope to gain valuable 
-      experience and achieve strong academic results. :)
-    </p>
-  </div>
-      
- <div style="margin-bottom:20px;">
-    <div style="display:flex; justify-content:space-between; align-items:baseline;">
-      <span style="font-weight:600;">
-        Offer from ByteDance!
-      </span>
-      <span class="small" style="font-style:italic;">
-        Dec 2025
-      </span>
-    </div>
-
-    <p class="small" style="margin-top:6px;">
-      I received a job offer from ByteDance, the position is AI chip Physical Design Engeneei!
-    </p>
-  </div>
-
-
-      
-
-</div>
 
     <div class="footer">© Hengjun Lu</div>
+
   </div>
 </body>
 </html>
