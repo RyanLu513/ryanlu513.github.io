@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -6,6 +7,7 @@
   <title>Hengjun Lu | Projects</title>
   <link rel="stylesheet" href="assets/style.css" />
 </head>
+
 <body>
   <div class="container">
 
@@ -13,6 +15,7 @@
       <div class="brand">
         <h1>Projects</h1>
       </div>
+
       <div class="nav">
         <a href="index.html">Home</a>
         <a href="education.html">Education</a>
@@ -23,13 +26,82 @@
       </div>
     </div>
 
+
     <!-- ================= Project 1 ================= -->
+
+    <div class="card">
+
+      <div style="display:flex; justify-content:space-between; align-items:baseline;">
+        <div style="font-weight:700; font-size:18px;">
+          Graph Neural Network–Based Circuit Partitioning
+        </div>
+
+        <div class="small" style="font-style:italic;">
+          Feb 2026 – Present
+        </div>
+      </div>
+
+      <div class="small" style="margin-top:6px;">
+        Focus: AI for EDA + GraphSAGE + Hypergraph Partitioning + Unsupervised Learning
+      </div>
+
+      <div style="display:flex; gap:0px; margin-top:14px; align-items:center;">
+
+        <div style="flex:0 0 75px;">
+          <img src="assets/images/usc3.jpg"
+               style="width:75px; height:75px; object-fit:cover; border-radius:5px;">
+        </div>
+
+        <div style="flex:1;">
+          <ul style="margin:0;">
+
+            <li>
+              Developed a learning-based circuit partitioner to improve over 
+              traditional Fiduccia–Mattheyses (FM) min-cut heuristics by 
+              capturing global connectivity in large-scale netlists.
+            </li>
+
+            <li>
+              Converted hypergraph netlists into graph representations and 
+              implemented a two-layer GraphSAGE GNN with unsupervised 
+              training and negative sampling.
+            </li>
+
+            <li>
+              Performed 2-way circuit partitioning using weighted k-means 
+              under a strict 49%–51% area balance constraint, optimizing 
+              cutsize while satisfying partition balance requirements.
+            </li>
+
+            <li>
+              Benchmarked against the traditional FM algorithm in terms 
+              of cutsize and runtime, demonstrating improved cutsize 
+              and global connectivity modeling.
+            </li>
+
+            <li>
+              Visualized high-dimensional node embeddings using t-SNE 
+              to evaluate clustering effectiveness and partition 
+              separability.
+            </li>
+
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- ================= Project 2 ================= -->
+
     <div class="card">
 
       <div style="display:flex; justify-content:space-between; align-items:baseline;">
         <div style="font-weight:700; font-size:18px;">
           Bidirectional Mesh NoC with Pipelined Processor
         </div>
+
         <div class="small" style="font-style:italic;">
           Aug 2025 – Present
         </div>
@@ -39,9 +111,8 @@
         Focus: NoC Router + 64-bit Pipelined CPU + Multicore SoC Integration
       </div>
 
-    
-
       <div style="display:flex; gap:0px; margin-top:14px; align-items:center;">
+
         <div style="flex:0 0 75px;">
           <img src="assets/images/usc3.jpg"
                style="width:75px; height:75px; object-fit:cover; border-radius:5px;">
@@ -49,34 +120,47 @@
 
         <div style="flex:1;">
           <ul style="margin:0;">
+
             <li>
-              Designed a bidirectional mesh NoC router with dual virtual channels, virtual cut-through switching,
-              and dynamic rotating arbitration for deadlock-free concurrent traffic.
+              Designed a bidirectional mesh NoC router with dual virtual 
+              channels, virtual cut-through switching, and dynamic rotating 
+              arbitration for deadlock-free concurrent traffic.
             </li>
+
             <li>
-              Built a 64-bit 4-stage pipelined processor with hazard detection, data forwarding,
-              and low-latency branch resolution logic.
+              Built a 64-bit 4-stage pipelined processor with hazard 
+              detection, data forwarding, and low-latency branch 
+              resolution logic.
             </li>
+
             <li>
-              Implemented a memory-mapped NIC and integrated 4 CPU–NIC–Router nodes into a multicore SoC system.
+              Implemented a memory-mapped NIC and integrated 
+              4 CPU–NIC–Router nodes into a multicore SoC system.
             </li>
+
             <li>
-              Completed RTL-to-GDS flow (Synopsys DC + Cadence Innovus): synthesis, floorplan, PnR, CTS,
-              and timing closure; verified with SystemVerilog testbench.
+              Completed RTL-to-GDS flow (Synopsys DC + Cadence Innovus): 
+              synthesis, floorplan, PnR, CTS, and timing closure; 
+              verified with SystemVerilog testbench.
             </li>
+
           </ul>
         </div>
+
       </div>
 
     </div>
 
-    <!-- ================= Project 2 ================= -->
+
+    <!-- ================= Project 3 ================= -->
+
     <div class="card">
 
       <div style="display:flex; justify-content:space-between; align-items:baseline;">
         <div style="font-weight:700; font-size:18px;">
-          Custom 512-bit SRAM Design & Optimization
+          Custom 512-bit SRAM Design &amp; Optimization
         </div>
+
         <div class="small" style="font-style:italic;">
           Feb 2025 – Jun 2025
         </div>
@@ -86,8 +170,8 @@
         Focus: SRAM Peripheral Design + Transistor-Level Schematic + Layout Optimization
       </div>
 
-    
       <div style="display:flex; gap:0px; margin-top:14px; align-items:center;">
+
         <div style="flex:0 0 75px;">
           <img src="assets/images/usc3.jpg"
                style="width:75px; height:75px; object-fit:cover; border-radius:5px;">
@@ -95,31 +179,42 @@
 
         <div style="flex:1;">
           <ul style="margin:0;">
+
             <li>
-              Implemented SRAM from RTL functional model to transistor-level schematic,
-              including address decoder, read/write control, and timing paths.
+              Implemented SRAM from RTL functional model to 
+              transistor-level schematic, including address decoder, 
+              read/write control, and timing paths.
             </li>
+
             <li>
-              Optimized device sizing in Spectre to improve stability and reduce power,
-              achieving Read SNM &gt; 220 mV and Write SNM &gt; 400 mV.
+              Optimized device sizing in Spectre to improve stability 
+              and reduce power, achieving Read SNM &gt; 220 mV 
+              and Write SNM &gt; 400 mV.
             </li>
+
             <li>
-              Built compact layout in Cadence Virtuoso with SKILL automation plus manual refinement
-              for dense peripheral circuitry.
+              Built compact layout in Cadence Virtuoso with SKILL 
+              automation plus manual refinement for dense 
+              peripheral circuitry.
             </li>
+
           </ul>
         </div>
+
       </div>
 
     </div>
 
-    <!-- ================= Project 3 ================= -->
+
+    <!-- ================= Project 4 ================= -->
+
     <div class="card">
 
       <div style="display:flex; justify-content:space-between; align-items:baseline;">
         <div style="font-weight:700; font-size:18px;">
           16-PE Systolic Array for Matrix Multiplication in Machine Learning Hardware
         </div>
+
         <div class="small" style="font-style:italic;">
           Sep 2024 – Dec 2024
         </div>
@@ -129,9 +224,8 @@
         Focus: Pipelined MAC + PE Design + RTL-to-GDS Physical Implementation
       </div>
 
-     
-
       <div style="display:flex; gap:0px; margin-top:14px; align-items:center;">
+
         <div style="flex:0 0 75px;">
           <img src="assets/images/usc3.jpg"
                style="width:75px; height:75px; object-fit:cover; border-radius:5px;">
@@ -139,28 +233,40 @@
 
         <div style="flex:1;">
           <ul style="margin:0;">
+
             <li>
-              Designed a pipelined MAC block (8-bit multiplier + 10-bit adder) and scaled it into a 16-PE systolic array.
+              Designed a pipelined MAC block 
+              (8-bit multiplier + 10-bit adder) and scaled it 
+              into a 16-PE systolic array.
             </li>
+
             <li>
-              Ran logic synthesis with SDC constraints (Synopsys DC) and completed PnR/CTS in Cadence Innovus.
+              Ran logic synthesis with SDC constraints (Synopsys DC) 
+              and completed PnR/CTS in Cadence Innovus.
             </li>
+
             <li>
-              Achieved stable 512 MHz via buffer insertion and resizing, and applied clock gating strategies for balanced PPA.
+              Achieved stable 512 MHz via buffer insertion and resizing, 
+              and applied clock gating strategies for balanced PPA.
             </li>
+
           </ul>
         </div>
+
       </div>
 
     </div>
 
-    <!-- ================= Project 4 ================= -->
+
+    <!-- ================= Project 5 ================= -->
+
     <div class="card">
 
       <div style="display:flex; justify-content:space-between; align-items:baseline;">
         <div style="font-weight:700; font-size:18px;">
-          Architecture Simulation & Design Space Exploration
+          Architecture Simulation &amp; Design Space Exploration
         </div>
+
         <div class="small" style="font-style:italic;">
           Feb 2025 – Jun 2025
         </div>
@@ -170,9 +276,8 @@
         Focus: Branch Prediction + gem5 DSE + GPU GEMM Profiling
       </div>
 
-     
-
       <div style="display:flex; gap:0px; margin-top:14px; align-items:center;">
+
         <div style="flex:0 0 75px;">
           <img src="assets/images/usc3.jpg"
                style="width:75px; height:75px; object-fit:cover; border-radius:5px;">
@@ -180,51 +285,70 @@
 
         <div style="flex:1;">
           <ul style="margin:0;">
+
             <li>
-              Implemented and evaluated multiple branch predictors using Intel Pin to compare accuracy/performance tradeoffs.
+              Implemented and evaluated multiple branch predictors 
+              using Intel Pin to compare accuracy/performance tradeoffs.
             </li>
+
             <li>
-              Explored microarchitecture parameters in gem5 (issue width, execution units, caches, DRAM) under area constraints.
+              Explored microarchitecture parameters in gem5 
+              (issue width, execution units, caches, DRAM) 
+              under area constraints.
             </li>
+
             <li>
-              Profiled GEMM workloads in GPGPU-sim, analyzing tile size and memory layout impact on IPC and stalls.
+              Profiled GEMM workloads in GPGPU-sim, analyzing tile 
+              size and memory layout impact on IPC and stalls.
             </li>
+
           </ul>
         </div>
+
       </div>
 
     </div>
+
+
     <!-- ================= Skills ================= -->
-   <div class="card">
 
-  <div style="font-weight:700; font-size:18px;">
-    Technical Skills
-  </div>
+    <div class="card">
 
-  <div style="margin-top:14px;">
-    <strong>RTL & Microarchitecture:</strong>
-    Verilog, VHDL
-  </div>
+      <div style="font-weight:700; font-size:18px;">
+        Technical Skills
+      </div>
 
-  <div style="margin-top:12px;">
-    <strong>EDA Tools:</strong>
-    Synopsys Design Compiler, Synopsys PrimeTime, Synopsys PrimePower,
-    Cadence Innovus, Cadence Virtuoso, Cadence Voltus,
-    ModelSim, Spectre, Calibre
-  </div>
+      <div style="margin-top:14px;">
+        <strong>RTL &amp; Microarchitecture:</strong>
+        Verilog, VHDL
+      </div>
 
-  <div style="margin-top:12px;">
-    <strong>Architecture & Simulation:</strong>
-    Intel Pin, gem5, GPGPU-sim
-  </div>
+      <div style="margin-top:12px;">
+        <strong>EDA Tools:</strong>
+        Synopsys Design Compiler, Synopsys PrimeTime, Synopsys PrimePower,
+        Cadence Innovus, Cadence Virtuoso, Cadence Voltus,
+        ModelSim, Spectre, Calibre
+      </div>
 
-  <div style="margin-top:12px;">
-    <strong>Programming:</strong>
-    C/C++, Python, MATLAB, Embedded Systems
-  </div>
+      
 
-</div>
- <div class="footer">© Hengjun Lu</div>
+      <div style="margin-top:12px;">
+        <strong>Architecture &amp; Simulation:</strong>
+        Intel Pin, gem5, GPGPU-sim
+      </div>
+
+      <div style="margin-top:12px;">
+        <strong>Programming:</strong>
+        C/C++, Python, MATLAB, Embedded Systems
+      </div>
+
+    </div>
+
+
+    <!-- ================= Footer ================= -->
+
+    <div class="footer">© Hengjun Lu</div>
+
   </div>
 </body>
 </html>
